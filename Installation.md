@@ -1,0 +1,68 @@
+# Running Meeseeks with Docker 🐳 (Recommended)
+
+1. **Install Docker**: If you haven't already, [install Docker on your machine](https://docs.docker.com/get-docker/).
+
+2. **Environment Variables**: Copy the [`.env.example`](".env.example") file to a new file named ``docker-meeseeks.env`` and modify the necessary environment variables.
+
+3. **Run the Docker Container**: Default port is `8502`. Run the Docker container with the following command.
+
+```bash
+docker run --env-file docker-meeseeks.env -p 8502:8502 ghcr.io/bearlike/meeseeks-chat:latest
+```
+4. Now, you should be able to access the Meeseeks chat interface at `http://hostname-or-ip:8502` in your web browser. Enjoy chatting with Meeseeks!
+
+# Installing dependencies using Poetry 🛠️
+
+This project is composed of multiple modules, each with its own set of dependencies. Follow the steps below to set up the project on your local machine.
+
+### Prerequisites
+
+- Python 3.10 or higher
+- [Poetry](https://python-poetry.org/docs/#installation) - Simplifies managing Python packages and dependencies.
+
+
+> [!NOTE]
+>  **Installation script for Mac and Linux Users:** Clone the repository, navigate to the project root and run the below script:
+> ```bash
+> chmod +x build-install.sh
+> ./build-install.sh fallback-install
+> ```
+
+
+### Manual Installation
+
+1. Clone the repository:
+
+    ```bash
+    git clone https://github.com/bearlike/Personal-Assistant.git
+    ```
+
+2. Navigate to the root directory of the project and install the main module's dependencies:
+
+    ```bash
+    cd Personal-Assistant
+    poetry install
+    ```
+
+3. To install the optional and development dependencies, navigate to the submodule directories (`meeseeks-api` and `meeseeks-chat`), and install their dependencies:
+
+    ```bash
+    poetry install --dev
+    cd ../meeseeks-api
+    poetry install
+    cd ../meeseeks-chat
+    poetry install
+    cd ..
+    ```
+
+4. **Environment Variables**: Copy the [``.env.example``](.env.example) file to a new file named ``.env`` and modify in the necessary environment variables.
+
+
+## Running the Meeseeks Chat Interface 🤖
+
+After installing the dependencies, you can run the application with the following command:
+
+```bash
+cd ./meeseeks-chat
+streamlit run chat_master.py
+```
