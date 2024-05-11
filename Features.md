@@ -1,4 +1,3 @@
-# Features 🔥
 <details>
 <summary><i>Legends (Expand to View) </i></summary>
 
@@ -7,6 +6,8 @@
 |     ✅    |    🚧      |   📅    |    🧐   |
 
 </details>
+
+# Features 🔥
 
 - (✅) [LangFuse](https://github.com/langfuse/langfuse) integrations to accurate log and monitor chains.                                                                                                      
 - (✅) Use natural language to interact with integrations and tools.                                                                                                                                          
