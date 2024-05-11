@@ -15,12 +15,12 @@
 - (🚧) Custom [Home Assistant Conversation Integration](https://www.home-assistant.io/integrations/conversation/) to allow voice assistance via [**HA Assist**](https://www.home-assistant.io/voice_control/).
 - (✅) A chat Interface using `streamlit` that shows the action plan, user types, and response from the LLM.                                                                                                  
 
-## Extras 👽
+# Extras 👽
 Optional feature that users can choose to install to further optimize their experience.
-- (🧐) **(Extras - Quality)** Use [CRITIC reflection framework](https://arxiv.org/pdf/2305.11738) to reflect on a response to a task/query using external tools via [`[^]`](https://llamahub.ai/l/agent/llama-index-agent-introspective).       
-- (📅) **(Extras - Privacy)** Integrate with [microsoft/presidio](https://github.com/microsoft/presidio) for customizable PII de-identification.                                                              
+- (🧐) **`Quality`** Use [CRITIC reflection framework](https://arxiv.org/pdf/2305.11738) to reflect on a response to a task/query using external tools via [`[^]`](https://llamahub.ai/l/agent/llama-index-agent-introspective).       
+- (📅) **`Privacy`** Integrate with [microsoft/presidio](https://github.com/microsoft/presidio) for customizable PII de-identification.                                                              
 
-## Integrations 📦
+# Integrations 📦
 
 | Status  |             Integration Name             | Description                                                                                                                       |
 | :----:  | :--------------------------------------: | --------------------------------------------------------------------------------------------------------------------------------- |
