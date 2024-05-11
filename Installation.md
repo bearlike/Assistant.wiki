@@ -1,4 +1,8 @@
 # Running Meeseeks with Docker 🐳 (Recommended)
+[![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=fff)](https://docs.docker.com/get-docker/)
+[![Windows](https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white)](#)
+[![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)](#)
+[![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=F0F0F0)](#)
 
 1. **Install Docker**: If you haven't already, [install Docker on your machine](https://docs.docker.com/get-docker/).
 
@@ -22,7 +26,11 @@ This project is composed of multiple modules, each with its own set of dependenc
 
 
 > [!NOTE]
->  **Installation script for Mac and Linux Users:** Clone the repository, navigate to the project root and run the below script:
+> [![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)](#)
+> [![WSL](https://img.shields.io/badge/WSL-0078D6?logo=windows&logoColor=white)](https://learn.microsoft.com/en-us/windows/wsl/install)
+> [![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=F0F0F0)](#)
+>
+> **Installation script for Mac and Linux Users:** Clone the repository, navigate to the project root and run the below script:
 > ```bash
 > chmod +x build-install.sh
 > ./build-install.sh fallback-install
