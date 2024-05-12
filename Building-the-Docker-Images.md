@@ -1,4 +1,4 @@
-# Building the Images
+# Building the Images 🐳
 To build the Docker images, follow these steps:
 
 1. **Navigate to the directory containing your Dockerfiles:**
@@ -12,7 +12,7 @@ To build the Docker images, follow these steps:
    docker build -f Dockerfile.chat -t ghcr.io/bearlike/meeseeks-chat:dev .
    docker build -f Dockerfile.api -t ghcr.io/bearlike/meeseeks-api:dev .
    ```
-# Running the Docker Images
+# Running the Docker Images 🏃‍♂️
 ```bash
 # Run the chat application 
 docker run --env-file docker-meeseeks.env -p 8502:8502 ghcr.io/bearlike/meeseeks-chat:dev
