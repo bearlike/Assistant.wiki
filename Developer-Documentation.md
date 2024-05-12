@@ -2,7 +2,7 @@
 
 Meeseeks is designed with a multi-agent architecture to efficiently handle complex user queries. It leverages multiple Large Language Models (LLMs) to break down tasks and utilizes semantic caching to minimize LLM calls.
 
-## Core Modules:
+## Core Modules
 
 - **`core/task_master.py`**:
     - **`generate_action_plan(user_query: str, model_name: str = None) -> List[dict]`**:
@@ -40,7 +40,7 @@ Meeseeks is designed with a multi-agent architecture to efficiently handle compl
         - Primarily used for conveying messages or asking for input.
 
 # Optional Modules
-## Chat Interface:
+## Chat Interface
 
 - **`meeseeks-chat/chat_master.py`**:
     - Implements the Streamlit-based chat interface.
