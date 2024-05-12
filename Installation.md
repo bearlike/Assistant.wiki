@@ -19,7 +19,7 @@ docker run --env-file docker-meeseeks.env -p 8502:8502 ghcr.io/bearlike/meeseeks
 
 This project is composed of multiple modules, each with its own set of dependencies. Follow the steps below to set up the project on your local machine.
 
-### Prerequisites
+## Prerequisites
 
 - Python 3.10 or higher
 - [Poetry](https://python-poetry.org/docs/#installation) - Simplifies managing Python packages and dependencies.
@@ -37,7 +37,7 @@ This project is composed of multiple modules, each with its own set of dependenc
 > ```
 
 
-### Manual Installation
+## Manual Installation
 
 1. Clone the repository:
 
@@ -66,7 +66,7 @@ This project is composed of multiple modules, each with its own set of dependenc
 4. **Environment Variables**: Copy the [``.env.example``](.env.example) file to a new file named ``.env`` and modify in the necessary environment variables.
 
 
-## Running the Meeseeks Chat Interface 🤖
+# Running the Meeseeks Chat Interface 🤖
 
 After installing the dependencies, you can run the application with the following command:
 
