@@ -19,4 +19,5 @@ docker run --env-file docker-meeseeks.env -p 8502:8502 ghcr.io/bearlike/meeseeks
 
 # Run the API 
 docker run --env-file docker-meeseeks.env -p 5123:5123 ghcr.io/bearlike/meeseeks-api:dev 
+# View Swagger docs at http://hostname_or_ip:5123/swagger-ui/
 ```
