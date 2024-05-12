@@ -1,4 +1,4 @@
-# Meeseeks: The Personal Assistant - Developer Documentation
+# Developer Documentation
 
 ## Project Architecture
 
