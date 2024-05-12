@@ -1,10 +1,8 @@
-# Developer Documentation
-
-## Project Architecture
+# Project Architecture
 
 Meeseeks is designed with a multi-agent architecture to efficiently handle complex user queries. It leverages multiple Large Language Models (LLMs) to break down tasks and utilizes semantic caching to minimize LLM calls.
 
-### Core Modules:
+## Core Modules:
 
 - **`core/task_master.py`**:
     - **`generate_action_plan(user_query: str, model_name: str = None) -> List[dict]`**:
@@ -41,15 +39,15 @@ Meeseeks is designed with a multi-agent architecture to efficiently handle compl
         - Simple tool to communicate directly with the user.
         - Primarily used for conveying messages or asking for input.
 
-## Optional Modules
-### Chat Interface:
+# Optional Modules
+## Chat Interface:
 
 - **`meeseeks-chat/chat_master.py`**:
     - Implements the Streamlit-based chat interface.
     - Handles user input, generates and runs the action plan, and displays the results.
     - Utilizes `streamlit` components for interactive chat features.
 
-## Understanding the Flow
+# Understanding the Flow
 
 1. **User Input**: The user interacts with the chat interface, providing a query in natural language.
 2. **Action Plan Generation**: The `core.task_master.generate_action_plan` function processes the user's query and creates an `TaskQueue` with a series of `ActionStep` instances.
@@ -57,7 +55,7 @@ Meeseeks is designed with a multi-agent architecture to efficiently handle compl
 4. **Response Generation**: The results from each tool are collected and compiled into a comprehensive response for the user.
 5. **User Interaction**: The response is presented to the user via the chat interface, completing the interaction cycle.
 
-## Contributing
+# Contributing
 
 This documentation provides a high-level overview of the Meeseeks project architecture. For detailed information on specific functions and classes, please refer to the inline comments within the code.
 
