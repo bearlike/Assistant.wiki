@@ -41,6 +41,7 @@ Meeseeks is designed with a multi-agent architecture to efficiently handle compl
         - Simple tool to communicate directly with the user.
         - Primarily used for conveying messages or asking for input.
 
+## Optional Modules
 ### Chat Interface:
 
 - **`meeseeks-chat/chat_master.py`**:
