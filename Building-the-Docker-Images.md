@@ -9,8 +9,8 @@ To build the Docker images, follow these steps:
 2. **Build the base (core), Chat and API image:**
    ```bash
    docker build -f Dockerfile.base -t ghcr.io/bearlike/meeseeks-base:dev .
-   docker build -f Dockerfile.chat -t ghcr.io/bearlike/meeseeks-chat:dev .
-   docker build -f Dockerfile.api -t ghcr.io/bearlike/meeseeks-api:dev .
+   docker build -f Dockerfile.chat --build-arg BASE_IMAGE=ghcr.io/bearlike/meeseeks-base:dev -t ghcr.io/bearlike/meeseeks-chat:dev .
+   docker build -f Dockerfile.api  --build-arg BASE_IMAGE=ghcr.io/bearlike/meeseeks-base:dev -t ghcr.io/bearlike/meeseeks-api:dev .
    ```
 # Running the Docker Images 🏃‍♂️
 ```bash
