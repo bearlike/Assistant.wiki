@@ -1,4 +1,4 @@
-## Commit Guidelines
+# Commit Guidelines
 
 We embrace the use of emojis to bring life and clarity to our commit messages, keeping the process engaging and organized. For an efficient emoji guide, visit [Gitmoji](https://gitmoji.dev).
 
