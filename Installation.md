@@ -8,12 +8,17 @@
 
 2. **Environment Variables**: Copy the [`.env.example`](".env.example") file to a new file named ``docker-meeseeks.env`` and modify the necessary environment variables.
 
-3. **Run the Docker Container**: Default port is `8502`. Run the Docker container with the following command.
+3. **Run the Docker Container**: Run the Docker container with the following command:
 
 ```bash
-docker run --env-file docker-meeseeks.env -p 8502:8502 ghcr.io/bearlike/meeseeks-chat:latest
+# Run the chat application 
+docker run --env-file docker-meeseeks.env --add-host=host.docker.internal:host-gateway -p 8502:8502 ghcr.io/bearlike/meeseeks-chat:dev
+
+# Run the REST API Server
+docker run --env-file docker-meeseeks.env -p 5123:5123 --add-host=host.docker.internal:host-gateway ghcr.io/bearlike/meeseeks-api:dev 
 ```
-4. Now, you should be able to access the Meeseeks chat interface at `http://hostname-or-ip:8502` in your web browser. Enjoy chatting with Meeseeks!
+4. Default port for the Chat App is `8502` and REST API server is `5123`. Now, you should be able to access the Meeseeks chat interface at `http://hostname-or-ip:8502` in your web browser. 
+5. The Swagger docs for the API server is available at `http://hostname_or_ip:5123/swagger-ui/` and the default API Key is `msk-strong-password`. Enjoy chatting with Meeseeks!
 
 # Installing dependencies using Poetry 🛠️
 
