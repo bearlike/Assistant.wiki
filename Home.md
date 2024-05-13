@@ -14,16 +14,6 @@
 # Project Motivation 🚀
 Meeseeks is an innovative AI assistant built on a multi-agent large language model (LLM) architecture. It tackles complex problems by breaking them down into atomic, reproducible tasks, each handled by autonomous agents powered by LLMs. This approach, combined with semantic caching, significantly enhances efficiency and reduces LLM calls. It is also tested to work with OpenAI-compatible endpoints [`[*]`](https://github.com/bearlike/Personal-Assistant/wiki/Additional-Resources). Meeseeks can also call different endpoints for different tools.
 
-
-<details>
-<summary><i>Legends (Expand to View) </i></summary>
-
-| Completed | In-Progress | Planned | Scoping |
-| :-------: | :---------: | :-----: | :-----: |
-|     ✅     |      🚧      |    📅    |    🧐    |
-
-</details>
-
 # Features 🔥
 > [!NOTE]
 > Visit [**Features - Wiki**](https://github.com/bearlike/Personal-Assistant/wiki/Features) for detailed information on tools and integration capabilities.
@@ -44,6 +34,7 @@ To contribute to Meeseeks, please follow these steps:
 2. Create a new branch for your contribution.
 3. Make your changes, commit your changes and push them to your forked repository.
 4. Open a pull request to the main repository, describing your changes and the problem they solve.
+5. Follow the [**Contributions (Wiki)**](https://github.com/bearlike/Personal-Assistant/wiki/Features) for guidelines.
 
 ## Bug Reports and Feature Requests 🐞
 
