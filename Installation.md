@@ -12,10 +12,10 @@
 
 ```bash
 # Run the chat application 
-docker run --env-file docker-meeseeks.env --add-host=host.docker.internal:host-gateway -p 8502:8502 ghcr.io/bearlike/meeseeks-chat:dev
+docker run --env-file docker-meeseeks.env --add-host=host.docker.internal:host-gateway -p 8502:8502 ghcr.io/bearlike/meeseeks-chat:latest
 
 # Run the REST API Server
-docker run --env-file docker-meeseeks.env -p 5123:5123 --add-host=host.docker.internal:host-gateway ghcr.io/bearlike/meeseeks-api:dev 
+docker run --env-file docker-meeseeks.env -p 5123:5123 --add-host=host.docker.internal:host-gateway ghcr.io/bearlike/meeseeks-api:latest
 ```
 4. Default port for the Chat App is `8502` and REST API server is `5123`. Now, you should be able to access the Meeseeks chat interface at `http://hostname-or-ip:8502` in your web browser. 
 5. The Swagger docs for the API server is available at `http://hostname_or_ip:5123/swagger-ui/` and the default API Key is `msk-strong-password`. Enjoy chatting with Meeseeks!
