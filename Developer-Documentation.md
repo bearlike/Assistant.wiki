@@ -1,20 +1,3 @@
-# Commit Guidelines
-
-We embrace the use of emojis to bring life and clarity to our commit messages, keeping the process engaging and organized. For an efficient emoji guide, visit [Gitmoji](https://gitmoji.dev).
-
-**Key Principles:**
-
-* **Imperative Tone:** Frame your commit messages as direct commands. For instance, prefer "Add feature" over "Added feature".
-* **Emoji Use:** Simplify and categorize your commits with these emojis:
-  * `📦 NEW`: Introducing new features.
-  * `👌 IMPROVE`: Enhancing existing functionality.
-  * `🐛 FIX`: Correcting bugs.
-  * `📖 DOC`: Updating or adding documentation.
-  * `🚀 RELEASE`: Releasing new versions.
-  * `🤖 TEST`: Committing test files.
-  * `‼️ BREAKING`: Making changes that break backward compatibility.
-
-Employ tools like VSCode to facilitate precise commits with appropriately tagged messages.
 # Project Architecture
 
 Meeseeks is designed with a multi-agent architecture to efficiently handle complex user queries. It leverages multiple Large Language Models (LLMs) to break down tasks and utilizes semantic caching to minimize LLM calls.
