@@ -8,7 +8,7 @@
 
 
 
-> Look at me, I'm Mr Meeseeks.
+> This Wiki is still under construction. New Contributions are welcome!
 
 
 # Project Motivation 🚀
