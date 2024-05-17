@@ -20,6 +20,37 @@ docker run --env-file docker-meeseeks.env -p 5123:5123 --add-host=host.docker.in
 4. Default port for the Chat App is `8502` and REST API server is `5123`. Now, you should be able to access the Meeseeks chat interface at `http://hostname-or-ip:8502` in your web browser. 
 5. The Swagger docs for the API server is available at `http://hostname_or_ip:5123/swagger-ui/` and the default API Key is `msk-strong-password`. Enjoy chatting with Meeseeks!
 
+## Docker Compose for Meeseeks 🐳
+[![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=fff)](https://docs.docker.com/get-docker/)
+[![Windows](https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white)](#)
+[![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)](#)
+[![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=F0F0F0)](#)
+
+```yaml
+version: '3.8'
+
+services:
+  chat_app:
+    image: ghcr.io/bearlike/meeseeks-chat:latest
+    container_name: meeseeks-chat
+    ports:
+      - "18502:8502"
+    env_file:
+      - stack.env
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+
+  rest_api_server:
+    image: ghcr.io/bearlike/meeseeks-api:latest
+    container_name: meeseeks-api
+    ports:
+      - "15123:5123"
+    env_file:
+      - stack.env
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+```
+
 # Installing dependencies using Poetry 🛠️
 
 This project is composed of multiple modules, each with its own set of dependencies. Follow the steps below to set up the project on your local machine.
